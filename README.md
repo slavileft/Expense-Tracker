@@ -8,6 +8,12 @@ A simple personal expense tracker built with **React Native (Expo)** and **Supab
 
 **➡️ [Download the Android APK from Git](https://github.com/slavileft/Expense-Tracker/releases/download/first/expense-tracker.apk)**
 
+## 🧑 Example user
+
+**User: st.lefterov@abv.bg**
+
+**Pass: 123456**
+
 ---
 
 ## 🛠 Tech stack
