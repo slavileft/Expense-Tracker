@@ -1,13 +1,14 @@
 {
   "expo": {
     "name": "Expense-Tracker",
-    "slug": "Expense-Tracker",
+    "slug": "best-expense-tracker",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.bestdigital.bestexpensetracker"
     },
     "android": {
       "adaptiveIcon": {
@@ -15,7 +16,8 @@
         "foregroundImage": "./assets/android-icon-foreground.png",
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
-      }
+      },
+      "package": "com.bestdigital.bestexpensetracker"
     },
     "web": {
       "favicon": "./assets/favicon.png"
@@ -23,6 +25,12 @@
     "plugins": [
       "expo-secure-store",
       "@react-native-community/datetimepicker"
-    ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "7134ff27-2229-48da-a739-340fea823c21"
+      }
+    },
+    "owner": "best-digital"
   }
 }
